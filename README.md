@@ -1,16 +1,16 @@
 # Last Outpost — Alpha Playtest (Windows PC)
 
-Top-down zombie survival and outpost-defense alpha playtest build (`Alpha 0.1.0`).
+Top-down zombie survival and outpost-defense alpha playtest build (`Alpha 0.1.1`).
 
 ## Download
 
 - [Latest Release](https://github.com/TylerG767/last-outpost-releases/releases/latest)
-- Direct download: [LastOutpost-Windows-0.1.0-alpha.zip](https://github.com/TylerG767/last-outpost-releases/releases/download/v0.1.0-alpha/LastOutpost-Windows-0.1.0-alpha.zip) (Windows 10/11 64-bit)
+- Direct download: [LastOutpost-Windows-0.1.1-alpha.zip](https://github.com/TylerG767/last-outpost-releases/releases/download/v0.1.1-alpha/LastOutpost-Windows-0.1.1-alpha.zip) (Windows 10/11 64-bit)
 
 ## Quick Start
 
-1. Download and extract `LastOutpost-Windows-0.1.0-alpha.zip` to a folder you can find again.
-2. Open the extracted `LastOutpost` folder and double-click `LastOutpost.exe`.
+1. Download and extract `LastOutpost-Windows-0.1.1-alpha.zip` to a folder you can find again.
+2. Double-click `LastOutpost.exe`.
 
 ## Windows SmartScreen
 
@@ -20,6 +20,7 @@ This alpha build is not code-signed yet, so Windows may show a SmartScreen warni
 
 - `WASD` or `Arrow keys`: Move
 - `Space`: Dash
+- `R`: Rotate barricade 90 degrees during Build phase
 - `Esc`: Pause
 - `F11`: Toggle fullscreen
 - Weapons auto-fire at the nearest zombie
