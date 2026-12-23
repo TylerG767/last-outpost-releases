@@ -43,4 +43,3 @@ On the Pause menu or End screen, click **COPY BUILD INFO** and paste that line i
 ---
 
 © 2026 Tyler Gordon. All rights reserved. Playtest build only — please do not redistribute.
-
